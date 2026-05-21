@@ -1,0 +1,11 @@
+export const SOCKET_EVENTS = {
+    NEW_NOTIFICATION: "NEW_NOTIFICATION",
+    NOTIFICATION_ACK: "NOTIFICATION_ACK",
+
+    ACKNOWLEDGEMENT_RECEIVED:
+        "ACKNOLEDGEMENT_RECIEVED",
+
+    CONNECT: "connect",
+    DISCONNECT: "disconnect",
+    CONNECT_ERROR: "connect_error"
+} as const;

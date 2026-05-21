@@ -1,0 +1,1 @@
+export const DEVICE_STORAGE_KEY = "notifyflow_device_id";

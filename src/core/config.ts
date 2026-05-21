@@ -1,0 +1,1 @@
+export const DEFAULT_WEBSOCKET_URL ="http://localhost:3000";

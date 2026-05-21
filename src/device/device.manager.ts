@@ -12,3 +12,8 @@ export function getOrCreateDeviceId()
     localStorage.setItem(DEVICE_STORAGE_KEY,deviceId);
     return deviceId;
 }
+
+export function removeDeviceId()
+{
+    localStorage.removeItem(DEVICE_STORAGE_KEY);
+}
